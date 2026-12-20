@@ -1,5 +1,7 @@
 # Interface Charly pour MakerCraft
 
+![Interface Charly pour MakerCraft : un ordinateur relié à une fraiseuse par la liaison série](img/interface-charly.png)
+
 *[English below](#english)*
 
 L'Interface Charly permet à [MakerCraft](https://makercraft.fe-be.fr) de piloter certaines machines Charly Robot par leur liaison série. Elle est gratuite, distribuée uniquement sous forme d'exécutable, et reste en **mode expérimental**.
