@@ -4,18 +4,18 @@
 
 *[English below](#english)*
 
-L'Interface Charly permet à [MakerCraft](https://makercraft.fe-be.fr) de piloter certaines machines Charly Robot par leur liaison série. Elle est gratuite, distribuée uniquement sous forme d'exécutable, et reste en **mode expérimental**.
+L'Interface Charly relie [MakerCraft](https://makercraft.fe-be.fr) au monde des Charly Robot : elle lit leurs fichiers et écoute leur liaison série. Le pilotage de la machine viendra plus tard. Elle est gratuite, distribuée uniquement sous forme d'exécutable, et reste en **mode expérimental**.
 
-**État au 20 décembre 2026 : aucune version n'est encore téléchargeable.** L'Interface est en train d'être séparée de MakerCraft. La première version arrivera dans les [Releases](../../releases) de ce dépôt, et l'installation depuis MakerCraft (Options > Machines) avec une version suivante de MakerCraft.
+**Version 0.2.0**, à télécharger dans les [Releases](../../releases). Elle s'utilise avec MakerCraft 0.3.0 bêta ou une version plus récente.
 
 ## Ce qu'elle fait
 
-- envoyer à la machine un programme préparé dans MakerCraft ;
-- suivre l'état et la position de la machine, mettre en pause, reprendre, arrêter ;
-- tenir un journal des échanges, pour aider à diagnostiquer un problème ;
+- lire les dessins `.cao`, les trajets `.fao` et les programmes `.pcb`, pour les ouvrir dans MakerCraft ;
+- écrire un `.pcb` à charger dans GPilote ;
+- écouter la liaison série et en tenir un journal, pour aider à diagnostiquer un problème ;
 - fonctionner avec un émulateur, pour essayer sans machine.
 
-Cartes visées : CNR1 et CNR2. Les autres commandes Charly ne sont pas prises en charge pour l'instant.
+**Elle n'envoie encore aucun programme à une vraie machine.** Pour usiner, passez par GPilote avec le `.iso` ou le `.pcb` préparé dans MakerCraft, d'abord en mode « Test sans robot ». Le `.pcb` n'a pas encore été essayé dans GPilote.
 
 ## Installation
 
@@ -47,18 +47,18 @@ Les retours d'essais sont les bienvenus dans les [Issues](../../issues) : préci
 
 ## English
 
-The Charly Interface lets [MakerCraft](https://makercraft.fe-be.fr) drive some Charly Robot machines through their serial link. It is free of charge, distributed as an executable only, and still **experimental**.
+The Charly Interface connects [MakerCraft](https://makercraft.fe-be.fr) to the Charly Robot world: it reads their files and listens to their serial link. Driving the machine will come later. It is free of charge, distributed as an executable only, and still **experimental**.
 
-**Status on 20 December 2026: no version can be downloaded yet.** The interface is being split out of MakerCraft. The first version will come in this repository's [Releases](../../releases), and installing it from MakerCraft (Options > Machines) with a later MakerCraft release.
+**Version 0.2.0** can be downloaded from the [Releases](../../releases). It works with MakerCraft 0.3.0 beta or later.
 
 ### What it does
 
-- send a program prepared in MakerCraft to the machine;
-- follow the machine state and position, pause, resume, stop;
-- keep a log of the exchanges to help diagnose problems;
+- read `.cao` drawings, `.fao` toolpaths and `.pcb` programs, so that MakerCraft can open them;
+- write a `.pcb` file for GPilote;
+- listen to the serial link and keep a log, to help diagnose problems;
 - run against an emulator, to try it without a machine.
 
-Targeted boards: CNR1 and CNR2. Other Charly controllers are not supported yet.
+**It does not send any program to a real machine yet.** To cut a part, use GPilote with the `.iso` or `.pcb` file prepared in MakerCraft, starting with its "Test sans robot" (test without robot) mode. The `.pcb` output has not been tried in GPilote yet.
 
 ### Installation
 
